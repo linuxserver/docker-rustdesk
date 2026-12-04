@@ -11,7 +11,6 @@ LABEL maintainer="thelamer"
 
 # title
 ENV TITLE="RustDesk" \
-    NO_GAMEPAD=true \
     NO_FULL=true \
     PIXELFLUX_WAYLAND=true
 
